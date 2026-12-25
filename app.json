@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Footy AI",
+    "slug": "friend-footy-ai",
+    "version": "1.0.0",
+    "scheme": "friendfooty",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.friendfooty.ai",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Connect to the Footy AI server on your own computer.",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "android": {
+      "package": "com.friendfooty.ai",
+      "blockedPermissions": ["android.permission.SYSTEM_ALERT_WINDOW"]
+    },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-font", "expo-video", "expo-document-picker", "./scripts/allow-local-api"]
+  }
+}

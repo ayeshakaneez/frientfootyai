@@ -1,0 +1,3 @@
+-r backend/requirements.txt
+supervision==0.25.1
+av==16.1.0
